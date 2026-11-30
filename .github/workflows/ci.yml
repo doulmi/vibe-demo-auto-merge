@@ -5,4 +5,4 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 900
+      - run: sleep 3000
